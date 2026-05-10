@@ -1,4 +1,4 @@
-# Opis
+# odkrywajcie
 Wersja bez sklepu. Aktualna.
 ## Prereqs
 - NodeJS 14.20.0
